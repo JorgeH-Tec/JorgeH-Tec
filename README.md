@@ -19,7 +19,7 @@ Sou Jorge Henrique, estudante de Análise e Desenvolvimento de Sistemas focado e
     <ul>
       <li>Gestão de credenciais e variáveis de ambiente.</li>
       <li>Segurança, estabilidade, manutenibilidade, POO e boas práticas</li>
-      <li><a href="https://github.com/JorgeH-Tec/java-rpa-api-automation">🔗 Ver Repositório</a></li>
+      <li><a href="https://github.com/JorgeH-Tec/rpa-egov">🔗 Ver Repositório</a></li>
     </ul>
   </p> <br>
 </details>
